@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A wide shot of a band playing on a brightly lit stage to a large crowd.",
+      "imageUrl": "https://images.unsplash.com/photo-1717978227391-fe68c7a9e02a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW5kJTIwY29uY2VydHxlbnwwfHx8fDE3NjEwNTc4OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band concert"
+    },
+    {
+      "id": "album-cover-1",
+      "description": "Abstract album art with geometric shapes and a dark color palette.",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhbGJ1bSUyMGNvdmVyfGVufDB8fHx8MTc2MTA1ODY5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "album cover"
+    },
+    {
+      "id": "album-cover-2",
+      "description": "Monochromatic album art with a textured, gritty feel.",
+      "imageUrl": "https://images.unsplash.com/photo-1604367233962-bce0799fbe9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWxidW0lMjBhcnR8ZW58MHx8fHwxNzYxMDcxNTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "album art"
+    },
+    {
+      "id": "album-cover-3",
+      "description": "Vibrant and colorful album art with a psychedelic design.",
+      "imageUrl": "https://images.unsplash.com/photo-1552250575-e508473b090f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3NjEwNDA5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "album-cover-4",
+      "description": "Minimalist album art with a single object in the center.",
+      "imageUrl": "https://images.unsplash.com/photo-1601257774527-a5b80a1f13ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWluaW1hbGlzdCUyMGRlc2lnbnxlbnwwfHx8fDE3NjEwNDIxODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist design"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A close-up shot of a guitarist playing a solo.",
+      "imageUrl": "https://images.unsplash.com/photo-1583784161563-a0183c5412ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxndWl0YXIlMjBwbGF5ZXJ8ZW58MHx8fHwxNzYxMDU1NjQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guitar player"
+    },
+    {
+      "id": "gallery-2",
+      "description": "The view from the stage of a cheering crowd at a concert.",
+      "imageUrl": "https://images.unsplash.com/photo-1533137098665-47ca60257cec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb25jZXJ0JTIwY3Jvd2R8ZW58MHx8fHwxNzYxMDk1NTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A black and white photo of the band backstage.",
+      "imageUrl": "https://images.unsplash.com/photo-1678656037828-371b7029cf10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5kJTIwYmFja3N0YWdlfGVufDB8fHx8MTc2MTEzNjM1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band backstage"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A drummer energetically playing during a live performance.",
+      "imageUrl": "https://images.unsplash.com/photo-1647168258564-3a99473c7536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkcnVtbWVyJTIwbGl2ZXxlbnwwfHx8fDE3NjEwNTc4OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drummer live"
+    },
+    {
+      "id": "gallery-5",
+      "description": "The lead singer engaging with the audience.",
+      "imageUrl": "https://images.unsplash.com/photo-1558457629-68688f7c185d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaW5nZXIlMjBjcm93ZHxlbnwwfHx8fDE3NjExMzYzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "singer crowd"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A wide shot of the entire band on stage with dramatic lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1625205336323-0032f33076fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiYW5kJTIwc3RhZ2V8ZW58MHx8fHwxNzYxMTA4ODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band stage"
+    },
+    {
+      "id": "default-avatar",
+      "description": "A generic avatar placeholder image.",
+      "imageUrl": "https://images.unsplash.com/photo-1704726135027-9c6f034cfa41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9maWxlJTIwYXZhdGFyfGVufDB8fHx8MTc2MTA1MjQyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile avatar"
+    }
+  ]
 }
