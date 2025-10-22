@@ -48,7 +48,7 @@ export default function ContactPage() {
       email: user?.email || "",
       subject: "",
       message: "",
-      attachment: null,
+      attachment: "",
     },
   });
 
